@@ -39,7 +39,8 @@ agent session, which is exactly where both incidents happened) must inject
 ## Install
 
 ```sh
-npm install @bounded-systems/github-budget @bounded-systems/audit-context @bounded-systems/env @bounded-systems/proc zod
+npx jsr add @bounded-systems/github-budget @bounded-systems/audit-context @bounded-systems/env @bounded-systems/proc
+npm install zod
 ```
 
 `zod` is a peer dependency (`^3.25 || ^4`).
