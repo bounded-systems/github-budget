@@ -1,5 +1,18 @@
 # @bounded-systems/github-budget
 
+## 0.1.2
+
+### Patch Changes
+
+- e921cd8: Document the `RateLimitAuditEntry` interface itself. No code change.
+
+## 0.1.1
+
+### Patch Changes
+
+- 81bcb5d: Generate `RateLimitAuditEntry` from the internal zod schema as an explicit interface, so JSR can read the public types directly. The checks on audit rows are unchanged. Export the `RateLimitBlock` type, and re-export `CommandResult` and `GhTruthReason`.
+- 3480c0c: Pin `@bounded-systems/audit-context` to `^0.2.1`, `@bounded-systems/env` to `^0.2.0` and `@bounded-systems/proc` to `^0.2.3`.
+
 ## 0.1.0
 
 ### Minor Changes
