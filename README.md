@@ -71,7 +71,8 @@ if (report === null) {
 }
 
 // Before a sweep, ask the sharper question: is there enough for THIS work?
-const strict = preflight({ needed: estimateSweepCost().perBucket });
+// queueSize is the number of issues the sweep will visit.
+const strict = preflight({ needed: estimateSweepCost(queueSize).perBucket });
 ```
 
 "Low" is **proportional** by default (under 10% of a bucket's own limit), not a
